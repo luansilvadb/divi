@@ -17,7 +17,7 @@
   "dependencies": {
     "@material/material-color-utilities": "^0.4.0",
     "@quasar/extras": "^1.16.4",
-    "axios": "^1.2.1",
+    "axios": "^1.18.0",
     "motion-v": "^2.2.0",
     "pinia": "^3.0.1",
     "quasar": "^2.16.0",
